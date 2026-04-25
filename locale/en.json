@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "title": "Cheonan Cultural Sites",
+    "subtitle": "Where culture comes alive in Cheonan"
+  },
+  "search": {
+    "placeholder": "Search for places..."
+  },
+  "category": {
+    "all": "All",
+    "exhibition": "Exhibition",
+    "festival": "Festival",
+    "park": "Park",
+    "museum": "Museum",
+    "performance": "Performance"
+  },
+  "venues": {
+    "empty": "No venues registered yet",
+    "emptyHint": "New cultural sites coming soon",
+    "error": "Failed to load information",
+    "retry": "Try again"
+  },
+  "map": {
+    "title": "View on Map",
+    "placeholder": "Loading map..."
+  },
+  "detail": {
+    "operatingHours": "Hours",
+    "admission": "Admission",
+    "phone": "Phone",
+    "website": "Website",
+    "directions": "Directions",
+    "share": "Share",
+    "viewOnMap": "View on map"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}

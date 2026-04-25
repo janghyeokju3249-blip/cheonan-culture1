@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "title": "천안 문화遗址",
+    "subtitle": "문화가 숨 쉬는 곳, 천안"
+  },
+  "search": {
+    "placeholder": "가고 싶은 곳을 검색해보세요"
+  },
+  "category": {
+    "all": "전체",
+    "exhibition": "전시",
+    "festival": "축제",
+    "park": "공원",
+    "museum": "박물관",
+    "performance": " 공연"
+  },
+  "venues": {
+    "empty": "등록된遗址가 없어요",
+    "emptyHint": "곧 새로운 文化遗址가 추가될 거예요",
+    "error": "정보를 불러오지 못했어요",
+    "retry": "다시 시도"
+  },
+  "map": {
+    "title": "지도에서 보기",
+    "placeholder": "지도를 불러오는 중..."
+  },
+  "detail": {
+    "operatingHours": "운영시간",
+    "admission": "입장료",
+    "phone": "전화",
+    "website": "웹사이트",
+    "directions": "길찾기",
+    "share": "공유하기",
+    "viewOnMap": "지도에서 보기"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}

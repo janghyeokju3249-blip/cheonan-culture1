@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "title": "天安 文化遗址",
+    "subtitle": "文化气息浓厚的城市, 天安"
+  },
+  "search": {
+    "placeholder": "搜索地点..."
+  },
+  "category": {
+    "all": "全部",
+    "exhibition": "展览",
+    "festival": "节日",
+    "park": "公园",
+    "museum": "博物馆",
+    "performance": "演出"
+  },
+  "venues": {
+    "empty": "暂无注册遗址",
+    "emptyHint": "新的文化遗址即将添加",
+    "error": "无法加载信息",
+    "retry": "重试"
+  },
+  "map": {
+    "title": "在地图上查看",
+    "placeholder": "正在加载地图..."
+  },
+  "detail": {
+    "operatingHours": "营业时间",
+    "admission": "门票",
+    "phone": "电话",
+    "website": "网站",
+    "directions": "路线",
+    "share": "分享",
+    "viewOnMap": "在地图上查看"
+  },
+  "footer": {
+    "rights": "版权所有."
+  }
+}

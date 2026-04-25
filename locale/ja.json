@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "title": "天安 文化遗址",
+    "subtitle": "文化が息づく街、天安"
+  },
+  "search": {
+    "placeholder": "行きたい場所を検索..."
+  },
+  "category": {
+    "all": "すべて",
+    "exhibition": "展示",
+    "festival": "フェスティバル",
+    "park": "公園",
+    "museum": "博物館",
+    "performance": "パフォーマンス"
+  },
+  "venues": {
+    "empty": "登録された遗址がありません",
+    "emptyHint": "곧 새로운 文化遗址가追加될 예정입니다",
+    "error": "情報を読み込めませんでした",
+    "retry": "再試行"
+  },
+  "map": {
+    "title": "地図で見る",
+    "placeholder": "地図を読み込み中..."
+  },
+  "detail": {
+    "operatingHours": "営業時間",
+    "admission": "入場料",
+    "phone": "電話",
+    "website": "ウェブサイト",
+    "directions": "道順",
+    "share": "共有",
+    "viewOnMap": "地図で見る"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
