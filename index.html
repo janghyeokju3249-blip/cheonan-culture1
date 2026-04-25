@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>천안 문화遗址</title>
-  <meta name="description" content="천안시 문화遗址, 축제, 공연, 전시 정보를 한눈에">
+  <title>천안 문화유적</title>
+  <meta name="description" content="천안시 문화유적, 축제, 공연, 전시 정보를 한눈에">
 
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;700&family=Gowun+Batang&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
@@ -41,7 +41,7 @@
 
     <!-- Search Expand -->
     <div class="search-expand" id="searchExpand">
-      <input type="text" id="searchInput" placeholder="遗址, 축제 검색..." data-i18n-placeholder="search.placeholder">
+      <input type="text" id="searchInput" placeholder="유적, 축제 검색...">
       <button class="search-close" id="searchClose"><i data-lucide="x"></i></button>
     </div>
   </header>
@@ -50,10 +50,10 @@
   <section class="hero">
     <div class="hero-pattern"></div>
     <div class="hero-content">
-      <h1 class="hero-title" data-i18n="hero.title">천안 문화遗址</h1>
-      <p class="hero-subtitle" data-i18n="hero.subtitle">문화가 숨 쉬는 곳, 천안</p>
+      <h1 class="hero-title">천안 문화유적</h1>
+      <p class="hero-subtitle">문화가 숨 쉬는 곳, 천안</p>
       <div class="hero-search">
-        <input type="text" id="heroSearchInput" placeholder="가고 싶은 곳을 검색해보세요" data-i18n-placeholder="search.placeholder">
+        <input type="text" id="heroSearchInput" placeholder="가고 싶은 곳을 검색해보세요">
         <button><i data-lucide="search"></i></button>
       </div>
     </div>
@@ -62,12 +62,12 @@
   <!-- Category Tabs -->
   <nav class="category-tabs">
     <div class="tabs-wrapper">
-      <button class="tab active" data-category="all" data-i18n="category.all">전체</button>
-      <button class="tab" data-category="exhibition" data-i18n="category.exhibition">전시</button>
-      <button class="tab" data-category="festival" data-i18n="category.festival">축제</button>
-      <button class="tab" data-category="park" data-i18n="category.park">공원</button>
-      <button class="tab" data-category="museum" data-i18n="category.museum">박물관</button>
-      <button class="tab" data-category="performance" data-i18n="category.performance"> 공연</button>
+      <button class="tab active" data-category="all">전체</button>
+      <button class="tab" data-category="exhibition">전시</button>
+      <button class="tab" data-category="festival">축제</button>
+      <button class="tab" data-category="park">공원</button>
+      <button class="tab" data-category="museum">박물관</button>
+      <button class="tab" data-category="performance"> 공연</button>
     </div>
   </nav>
 
@@ -83,8 +83,8 @@
         <!-- Empty State -->
         <div class="empty-state" id="emptyState" style="display:none">
           <div class="empty-icon">🏛️</div>
-          <p data-i18n="venues.empty">등록된遗址가 없어요</p>
-          <span data-i18n="venues.emptyHint">곧 새로운 文化遗址가 추가될 거예요</span>
+          <p>등록된 유적이 없어요</p>
+          <span>곧 새로운 문화유적이 추가될 거예요</span>
         </div>
 
         <!-- Loading Skeleton -->
@@ -97,18 +97,18 @@
         <!-- Error State -->
         <div class="error-state" id="errorState" style="display:none">
           <div class="error-icon">😢</div>
-          <p data-i18n="venues.error">정보를 불러오지 못했어요</p>
-          <button class="btn-retry" id="retryBtn" data-i18n="venues.retry">다시 시도</button>
+          <p>정보를 불러오지 못했어요</p>
+          <button class="btn-retry" id="retryBtn">다시 시도</button>
         </div>
       </section>
 
       <!-- Map Section -->
       <section class="map-section">
-        <h2 class="section-title" data-i18n="map.title">지도에서 보기</h2>
+        <h2 class="section-title">지도에서 보기</h2>
         <div class="map-wrapper">
           <div id="map" class="map"></div>
           <div class="map-placeholder" id="mapPlaceholder">
-            <p data-i18n="map.placeholder">지도를 불러오는 중...</p>
+            <p>지도를 불러오는 중...</p>
           </div>
         </div>
       </section>
@@ -133,7 +133,7 @@
         <span class="logo-icon">🎋</span>
         <span>천안 문화</span>
       </div>
-      <p class="footer-copy">© 2026 천안 문화遗址. All rights reserved.</p>
+      <p class="footer-copy">© 2026 천안 문화유적. All rights reserved.</p>
       <div class="footer-social">
         <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
         <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
